@@ -1,0 +1,59 @@
+{
+  "job_id": "443bc500-0130-46c6-8d6f-0af20ae2c11c",
+  "commit": "a5063baae01260c9db663fcb098d859cf2aadd03",
+  "pinned": {
+    "main": "a5063baae01260c9db663fcb098d859cf2aadd03"
+  },
+  "started_utc": "2026-11-23T14:59:02+00:00",
+  "queue": [
+    {
+      "variant": "v20-pq-sort",
+      "targets": "F2",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "1",
+      "round": 1
+    },
+    {
+      "variant": "v20-pq-sort",
+      "targets": "F2",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "2",
+      "round": 1
+    },
+    {
+      "variant": "v21-pq-group-by",
+      "targets": "F2",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "1",
+      "round": 1
+    },
+    {
+      "variant": "v21-pq-group-by",
+      "targets": "F2",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "2",
+      "round": 1
+    }
+  ],
+  "finished": "Completed"
+}

@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+,v34-auto-date-time-no-date-table,2026-11-21T02:07:56.440Z,2026-11-21T02:17:15.472Z,refreshed,2571.0,1985.0,9.32,994.0,593.0,174.0,25793196.0,6.0

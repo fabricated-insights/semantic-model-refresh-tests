@@ -1,0 +1,14 @@
+Object,OperationDetailName,DurationSec,CpuSec,Rows
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,TabularRefresh,1.1,0.3,0
+,Commit,0.8,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,ExecuteSql,0.6,0.0,0
+b14b149e-b062-4128-955f-42f5effa6126,Backup,0.5,0.0,428082
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,ReadData,0.3,0.2,100450
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,Process,0.3,0.3,0
+,Rollback,0.0,0.0,0
+b14b149e-b062-4128-955f-42f5effa6126,TabularSequencePoint,0.0,0.0,0
+b14b149e-b062-4128-955f-42f5effa6126,TabularCommit,0.0,0.0,0
+b14b149e-b062-4128-955f-42f5effa6126,MetadataTraversalDuringBackup,0.0,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,VertiPaq,0.0,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,CompressSegment,0.0,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,AnalyzeEncodeData,0.0,0.0,0

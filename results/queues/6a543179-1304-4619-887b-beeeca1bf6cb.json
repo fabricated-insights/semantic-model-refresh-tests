@@ -1,0 +1,165 @@
+{
+  "job_id": "6a543179-1304-4619-887b-beeeca1bf6cb",
+  "commit": "3b2cde4184caf9bb97b3a5b28deb35dd70f232ef",
+  "pinned": {
+    "main": "3b2cde4184caf9bb97b3a5b28deb35dd70f232ef"
+  },
+  "started_utc": "2026-11-22T16:20:20+00:00",
+  "queue": [
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99b-one-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99c-crossjoin-only",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99e-sales-flat",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99h-staging-buffers",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99i-buffer-stg-sales",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99h-staging-buffers",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99i-buffer-stg-sales",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    }
+  ],
+  "finished": "Completed"
+}

@@ -1,0 +1,16 @@
+Object,OperationDetailName,DurationSec,CpuSec,Rows
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,TabularRefresh,4.2,0.6,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,ExecuteSql,3.0,0.0,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,TabularRefresh,2.1,0.1,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,ExecuteSql,1.8,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,Process,1.0,0.6,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,ReadData,1.0,0.6,100450
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,Process,0.3,0.1,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,ReadData,0.3,0.1,4018
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,AnalyzeEncodeData,0.0,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,CompressSegment,0.0,0.0,0
+<NA>,Rollback,0.0,0.0,
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,CompressSegment,0.0,0.0,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,AnalyzeEncodeData,0.0,0.0,0
+Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,VertiPaq,0.0,0.0,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,VertiPaq,0.0,0.0,0

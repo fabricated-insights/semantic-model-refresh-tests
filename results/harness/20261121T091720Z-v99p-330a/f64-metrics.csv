@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-21T09:32:52.6090629Z,v99p-high-cardinality,2026-11-21T09:20:32.062Z,2026-11-21T09:32:52.603Z,refreshed,2902.0,1194.0,12.34,1293.0,702.0,166.0,215521995,6

@@ -1,0 +1,107 @@
+{
+  "job_id": "e7a8ca52-c5ff-454e-9175-5dd58ad20e93",
+  "commit": "a5063baae01260c9db663fcb098d859cf2aadd03",
+  "pinned": {
+    "main": "a5063baae01260c9db663fcb098d859cf2aadd03"
+  },
+  "started_utc": "2026-11-23T13:13:07+00:00",
+  "queue": [
+    {
+      "variant": "v00-baseline",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "true",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 1
+    },
+    {
+      "variant": "v00-baseline",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 1
+    },
+    {
+      "variant": "v22-dax-calc-columns",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "true",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 1
+    },
+    {
+      "variant": "v22-dax-calc-columns",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 1
+    },
+    {
+      "variant": "v00-baseline",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "true",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 2
+    },
+    {
+      "variant": "v00-baseline",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 2
+    },
+    {
+      "variant": "v22-dax-calc-columns",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "true",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 2
+    },
+    {
+      "variant": "v22-dax-calc-columns",
+      "targets": "F2",
+      "data_tag": "data-10m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "6",
+      "round": 2
+    }
+  ],
+  "finished": "Completed"
+}

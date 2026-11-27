@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-21T00:49:22.6177057Z,v35-calc-tables-four-copies,2026-11-21T00:39:23.184Z,2026-11-21T00:49:22.614Z,refreshed,13062.0,1586.0,9.99,1029.0,369.0,273.0,147082700,6

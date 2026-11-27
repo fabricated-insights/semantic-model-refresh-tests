@@ -1,0 +1,12 @@
+Object,OperationDetailName,Began,Ended,EndStatus
+fe4b7ed4-bbdc-48ba-aa51-e9eae49eb056,TabularSequencePoint,2026-11-23T16:44:16.8924038Z,,
+Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,TabularRefresh,2026-11-23T16:44:17.1038235Z,,
+Sales Flat.Sales Flat,TabularRefresh,2026-11-23T16:44:17.1361236Z,,
+Sales Flat.Sales Flat,ExecuteSql,2026-11-23T16:44:17.2542818Z,,
+Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,ExecuteSql,2026-11-23T16:44:17.2773188Z,,
+Customer Stats.Customer Stats,TabularRefresh,2026-11-23T16:44:18.7802542Z,,
+Customer Stats.Customer Stats,ExecuteSql,2026-11-23T16:44:18.820771Z,,
+Model.15d460ac-5121-4fa3-9240-b70400d77763,RelationshipBuildPrepare,2026-11-23T16:44:22.0974951Z,,
+Model.55fa90e1-00c5-4666-8bc8-dde516c69228,RelationshipBuildPrepare,2026-11-23T16:44:22.1034945Z,,
+Model.a7c057d3-ede2-4fdd-812a-d5be2dc1569f,RelationshipBuildPrepare,2026-11-23T16:44:22.1122292Z,,
+Model.7a71d08b-0c26-46a2-b754-69b8e39a97f9,RelationshipBuildPrepare,2026-11-23T16:44:24.5198762Z,,

@@ -1,0 +1,5 @@
+Object,OperationDetailName,Began,Ended,EndStatus
+24584998-2f0b-4aa2-9a4e-3fac81630220,TabularSequencePoint,2026-11-22T22:53:31.1657584Z,,
+Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,TabularRefresh,2026-11-22T22:53:31.2772025Z,,
+Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,ExecuteSql,2026-11-22T22:53:31.5159387Z,,
+Model.a7c057d3-ede2-4fdd-812a-d5be2dc1569f,RelationshipBuildPrepare,2026-11-22T22:53:37.4302865Z,,

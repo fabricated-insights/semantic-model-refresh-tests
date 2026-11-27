@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+,v26-bad-dax,2026-11-21T18:58:46.158Z,2026-11-21T19:09:00.410Z,refreshed,1657.0,1419.0,10.24,1102.0,661.0,197.0,25506840.0,6.0

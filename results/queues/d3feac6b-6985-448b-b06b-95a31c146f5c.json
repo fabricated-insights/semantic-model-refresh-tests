@@ -1,0 +1,25 @@
+{
+  "job_id": "d3feac6b-6985-448b-b06b-95a31c146f5c",
+  "commit": "a669ef2af9c3be846e451d90964c1e160d87d3fe",
+  "pinned": {
+    "main": "a669ef2af9c3be846e451d90964c1e160d87d3fe",
+    "deploy": "3da515cabe58b53b303bcc7f0415e6f1f028fa69"
+  },
+  "pipeline_workspace": "<F64old-workspace-id>",
+  "pipeline_id": "689d5dfd-a9d6-4ed6-b4ec-42ff553d1b38",
+  "started_utc": "2026-11-23T06:58:46+00:00",
+  "queue": [
+    {
+      "variant": "v99q-customer-stats",
+      "targets": "F64-NE-api",
+      "data_tag": "data-10m-v1",
+      "source_type": "sql",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    }
+  ],
+  "finished": "Completed"
+}

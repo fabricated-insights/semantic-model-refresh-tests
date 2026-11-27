@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+,v99h-staging-buffers,2026-11-22T22:24:15.489Z,2026-11-22T22:44:18.548Z,refreshed,25838.0,25704.0,20.05,4184.0,3950.0,74.0,38422496.0,6.0

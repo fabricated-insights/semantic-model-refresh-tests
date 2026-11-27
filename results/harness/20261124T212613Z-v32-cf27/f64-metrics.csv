@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-24T21:28:26.8874715Z,v32-calc-columns-aggregate,2026-11-24T21:27:24.316Z,2026-11-24T21:28:26.886Z,refreshed,626.0,315.0,1.04,118.0,60.0,18.0,24570331,6

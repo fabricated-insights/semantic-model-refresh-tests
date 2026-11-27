@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-23T21:55:52.8777125Z,v19b-rfm-only-1m,2026-11-23T21:55:15.531Z,2026-11-23T21:55:52.872Z,refreshed,845.0,617.0,0.62,90.0,70.0,7.0,2561255,2

@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-22T06:34:03.0284709Z,v23-dax-calc-tables,2026-11-22T06:09:07.704Z,2026-11-22T06:34:03.013Z,refreshed,13064.0,1841.0,24.92,2236.0,1395.0,406.0,75922895,6

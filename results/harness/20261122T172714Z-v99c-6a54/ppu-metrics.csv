@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+,v99c-crossjoin-only,2026-11-22T17:30:19.973Z,2026-11-22T17:53:55.535Z,refreshed,25787.0,25681.0,23.59,5041.0,4833.0,64.0,35817730.0,6.0

@@ -1,0 +1,14 @@
+Object,OperationDetailName,DurationSec,CpuSec,Rows
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,TabularRefresh,2.7,0.1,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,ExecuteSql,2.4,0.0,0
+<NA>,Commit,0.9,0.0,
+0838e63d-4a32-4bf9-baff-40e855072adb,Backup,0.5,0.1,428082
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,Process,0.2,0.1,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,ReadData,0.1,0.1,4018
+0838e63d-4a32-4bf9-baff-40e855072adb,TabularSequencePoint,0.0,0.0,0
+0838e63d-4a32-4bf9-baff-40e855072adb,MetadataTraversalDuringBackup,0.0,0.0,0
+0838e63d-4a32-4bf9-baff-40e855072adb,TabularCommit,0.0,0.0,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,CompressSegment,0.0,0.0,0
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,AnalyzeEncodeData,0.0,0.0,0
+<NA>,Rollback,0.0,0.0,
+Date.Date-44d762f0-a871-4687-b253-096276d9658b,VertiPaq,0.0,0.0,0

@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-23T13:26:52.6888371Z,v20-pq-sort,2026-11-23T13:25:10.154Z,2026-11-23T13:26:52.685Z,refreshed,5292.0,5070.0,1.71,121.0,102.0,6.0,2561140,2

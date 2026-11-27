@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-24T19:10:48.4616735Z,v99-kitchen-sink,2026-11-24T19:02:10.787Z,2026-11-24T19:10:48.459Z,refreshed,22051.0,21637.0,8.63,1038.0,901.0,42.0,40515912,2

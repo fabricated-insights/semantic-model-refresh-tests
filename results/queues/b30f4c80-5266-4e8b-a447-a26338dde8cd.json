@@ -1,0 +1,99 @@
+{
+  "job_id": "b30f4c80-5266-4e8b-a447-a26338dde8cd",
+  "commit": "3f3664b0c9f3f69adfe71227615b57f4f9e5871a",
+  "pinned": {
+    "main": "3f3664b0c9f3f69adfe71227615b57f4f9e5871a"
+  },
+  "started_utc": "2026-11-22T11:28:56+00:00",
+  "queue": [
+    {
+      "variant": "v99e-sales-flat",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99e-sales-flat",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    }
+  ],
+  "finished": "Completed"
+}

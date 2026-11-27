@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-24T01:28:52.9300955Z,v99i-buffer-stg-sales,2026-11-24T00:53:05.81Z,2026-11-24T01:28:52.933Z,refreshed,24176.0,23835.0,35.79,6544.0,6317.0,71.0,38422496,2

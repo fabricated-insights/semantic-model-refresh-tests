@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-21T05:42:45.9380641Z,v27-high-cardinality-visuals,2026-11-21T05:37:05.839Z,2026-11-21T05:42:45.924Z,refreshed,2300.0,1837.0,5.67,556.0,357.0,80.0,25506840,6

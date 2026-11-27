@@ -1,0 +1,5 @@
+Object,OperationDetailName,Began,Ended,EndStatus
+b14b149e-b062-4128-955f-42f5effa6126,TabularSequencePoint,2026-11-24T01:46:00.2358344Z,,
+PQ Customer RFM.PQ Customer RFM,TabularRefresh,2026-11-24T01:46:34.7763407Z,,
+PQ Customer RFM.PQ Customer RFM,ExecuteSql,2026-11-24T01:46:34.7938565Z,,
+,Rollback,2026-11-24T01:53:26.4049034Z,,

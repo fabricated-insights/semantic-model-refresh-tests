@@ -1,0 +1,44 @@
+{
+  "job_id": "424b4181-3372-4d12-873b-425059b1a875",
+  "commit": "3b2cde4184caf9bb97b3a5b28deb35dd70f232ef",
+  "pinned": {
+    "main": "3b2cde4184caf9bb97b3a5b28deb35dd70f232ef"
+  },
+  "started_utc": "2026-11-22T16:20:13+00:00",
+  "queue": [
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    }
+  ],
+  "finished": "Completed"
+}

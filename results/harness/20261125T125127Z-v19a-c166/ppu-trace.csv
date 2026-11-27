@@ -1,0 +1,1401 @@
+eventclass,eventsubclass,currenttime,starttime,endtime,duration,cputime,objectname,objectpath,integerdata,textdata,success,error
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:41.204Z"",
+	""timeEnd"": ""2026-11-25T12:54:41.220Z"",
+
+	""durationMs"": 16,
+	""queryProcessingCpuTimeMs"": 16,
+	""totalCpuTimeMs"": 16,
+	""executionDelayMs"": 3,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""ActAs"",
+	""intendedUsage"": 2
+}",,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:41.235Z"",
+	""timeEnd"": ""2026-11-25T12:54:41.282Z"",
+
+	""durationMs"": 47,
+	""queryProcessingCpuTimeMs"": 16,
+	""totalCpuTimeMs"": 16,
+	""executionDelayMs"": 4,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""discoverType"": 35,
+	""intendedUsage"": 2
+}",,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:41.642Z"",
+	""timeEnd"": ""2026-11-25T12:54:41.735Z"",
+
+	""durationMs"": 94,
+	""queryProcessingCpuTimeMs"": 16,
+	""totalCpuTimeMs"": 16,
+	""executionDelayMs"": 85,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""discoverType"": 35,
+	""intendedUsage"": 2
+}",,
+CommandEnd,Batch,2026-11-25 12:54:41.890,2026-11-25 12:54:41.766,2026-11-25 12:54:41.890,125,63,,,,"<Batch Transaction=""false"" xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine"">
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_MODEL</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_DATA_SOURCES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_TABLES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_COLUMNS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ATTRIBUTE_HIERARCHIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PARTITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_RELATIONSHIPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_MEASURES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_HIERARCHIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_LEVELS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ANNOTATIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_KPIS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CULTURES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_OBJECT_TRANSLATIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_LINGUISTIC_METADATA</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_TABLES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_COLUMNS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_HIERARCHIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_MEASURES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ROLES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ROLE_MEMBERSHIPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_TABLE_PERMISSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_VARIATIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_SETS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_SETS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_EXTENDED_PROPERTIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_EXPRESSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_COLUMN_PERMISSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_DETAIL_ROWS_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_RELATED_COLUMN_DETAILS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_GROUP_BY_COLUMNS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CALCULATION_GROUPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CALCULATION_ITEMS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ALTERNATE_OF_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_REFRESH_POLICIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_FORMAT_STRING_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_QUERY_GROUPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CHANGED_PROPERTIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_DATA_COVERAGE_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CALCULATION_EXPRESSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+</Batch>
+
+[PeakMemory: 0 KB]",Success,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:41.767Z"",
+	""timeEnd"": ""2026-11-25T12:54:41.892Z"",
+
+	""durationMs"": 125,
+	""queryProcessingCpuTimeMs"": 63,
+	""totalCpuTimeMs"": 63,
+	""executionDelayMs"": 1,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""Batch"",
+	""discoverType"": 136,
+	""intendedUsage"": 2
+}",,
+CommandEnd,Subscribe,2026-11-25 12:54:42.126,2026-11-25 12:54:42.126,2026-11-25 12:54:42.126,0,0,,,,"<Subscribe xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine"">
+          <SubscriptionId xmlns=""http://schemas.microsoft.com/analysisservices/2018/engine/800"">TRACE_SUBSCRIPTION_89870b9e-fb72-4074-b8de-a44e463cd7d4</SubscriptionId>
+        </Subscribe>
+
+[PeakMemory: 0 KB]",Success,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:44.455Z"",
+	""timeEnd"": ""2026-11-25T12:54:44.455Z"",
+
+	""durationMs"": 0,
+	""queryProcessingCpuTimeMs"": 0,
+	""totalCpuTimeMs"": 0,
+	""executionDelayMs"": 0,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""ActAs"",
+	""intendedUsage"": 2
+}",,
+CommandEnd,BeginTransaction,2026-11-25 12:54:44.470,2026-11-25 12:54:44.456,2026-11-25 12:54:44.470,16,0,,,,"<BeginTransaction xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine""/>
+
+[PeakMemory: 0 KB]",Success,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:44.455Z"",
+	""timeEnd"": ""2026-11-25T12:54:44.471Z"",
+
+	""durationMs"": 16,
+	""totalCpuTimeMs"": 0,
+	""executionDelayMs"": 0,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""Transaction"",
+	""intendedUsage"": 2
+}",,
+CommandEnd,BeginTransaction,2026-11-25 12:54:44.500,,,,0,,,,"<BeginTransaction xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine""/>",Success,
+CommandEnd,Batch,2026-11-25 12:54:44.580,,,,31,,,,"<Batch Transaction=""false"" xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine"">
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_MODEL</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_DATA_SOURCES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_TABLES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_COLUMNS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ATTRIBUTE_HIERARCHIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PARTITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_RELATIONSHIPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_MEASURES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_HIERARCHIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_LEVELS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ANNOTATIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_KPIS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CULTURES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_OBJECT_TRANSLATIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_LINGUISTIC_METADATA</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_TABLES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_COLUMNS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_HIERARCHIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_MEASURES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ROLES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ROLE_MEMBERSHIPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_TABLE_PERMISSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_VARIATIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_SETS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_PERSPECTIVE_SETS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_EXTENDED_PROPERTIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_EXPRESSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_COLUMN_PERMISSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_DETAIL_ROWS_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_RELATED_COLUMN_DETAILS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_GROUP_BY_COLUMNS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CALCULATION_GROUPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CALCULATION_ITEMS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_ALTERNATE_OF_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_REFRESH_POLICIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_FORMAT_STRING_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_QUERY_GROUPS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CHANGED_PROPERTIES</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_DATA_COVERAGE_DEFINITIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+  <Discover xmlns=""urn:schemas-microsoft-com:xml-analysis"">
+    <RequestType>TMSCHEMA_CALCULATION_EXPRESSIONS</RequestType>
+    <Restrictions>
+      <RestrictionList>
+        <DatabaseName>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseName>
+      </RestrictionList>
+    </Restrictions>
+    <Properties>
+      <PropertyList/>
+    </Properties>
+  </Discover>
+</Batch>",Success,
+ProgressReportEnd,ExecuteSql,2026-11-25 12:55:00.503,2026-11-25 12:54:44.783,2026-11-25 12:55:00.503,15719,0,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,"let __AS_Query__ = Customer
+,
+__AS_Table__ = Table.FromValue(__AS_Query__),
+__AS_Compact__ = Table.RemoveColumns(__AS_Table__, Table.ColumnsOfType(__AS_Table__, { type table, type record, type list })),
+__AS_Effective__ = Table.TransformColumnNames(__AS_Compact__, Text.Clean)
+in __AS_Effective__",Success,
+ProgressReportEnd,ReadData,2026-11-25 12:55:05.006,2026-11-25 12:55:00.503,2026-11-25 12:55:05.006,4505,1734,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,104990,Finished reading data for the '<oii>Customer</oii>' table. (TableTMID='13'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:55:05.116,2026-11-25 12:55:05.070,2026-11-25 12:55:05.116,47,47,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Compression for the segment '0' of the '<oii>Customer</oii>' table completed in '1035' steps with '398' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='13'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,0,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Country Code</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Continent</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Country</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>State Code</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Zip Code</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>City</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Age</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Name</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,31,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>CustomerKey</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,0,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>State</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,0,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Gender</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,0,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Birthday</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.130,2026-11-25 12:55:05.116,2026-11-25 12:55:05.130,16,0,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished compressing segment 0 of column '<oii>Address</oii>' for the '<oii>Customer</oii>' table. (TableTMID='13'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:55:05.130,2026-11-25 12:55:05.070,2026-11-25 12:55:05.130,63,188,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,Finished Analyzing\Encoding segment 0 for the '<oii>Customer</oii>' table. (TableTMID='13'),Success,
+ProgressReportEnd,Process,2026-11-25 12:55:05.146,2026-11-25 12:55:00.503,2026-11-25 12:55:05.146,4646,1813,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,"Finished processing the '<oii>Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59</oii>' partition of the '<oii>Customer</oii>' table. (TableTMID='13', PartitionTMID='121')",Success,
+ProgressReportEnd,TabularRefresh,2026-11-25 12:55:05.146,2026-11-25 12:54:44.690,2026-11-25 12:55:05.146,20458,1828,Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Customer.Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59,0,"Finished processing partition '<oii>Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59</oii>' of table '<oii>Customer</oii>'. (TableTMID='13', PartitionTMID='121');
+
+[MashupCPUTime: 4375 ms, MashupPeakMemory: 261928 KB]",Success,
+ProgressReportEnd,ExecuteSql,2026-11-25 12:55:05.540,2026-11-25 12:55:05.303,2026-11-25 12:55:05.540,234,0,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,"let __AS_Query__ = Product
+,
+__AS_Table__ = Table.FromValue(__AS_Query__),
+__AS_Compact__ = Table.RemoveColumns(__AS_Table__, Table.ColumnsOfType(__AS_Table__, { type table, type record, type list })),
+__AS_Effective__ = Table.TransformColumnNames(__AS_Compact__, Text.Clean)
+in __AS_Effective__",Success,
+ProgressReportEnd,ReadData,2026-11-25 12:55:05.633,2026-11-25 12:55:05.540,2026-11-25 12:55:05.633,94,47,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,2517,Finished reading data for the '<oii>Product</oii>' table. (TableTMID='19'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:55:05.633,2026-11-25 12:55:05.633,2026-11-25 12:55:05.633,0,0,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Compression for the segment '0' of the '<oii>Product</oii>' table completed in '74' steps with '26' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='19'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Subcategory Code</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Weight Unit Measure</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Weight</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,0,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Manufacturer</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Product Code</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Brand</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Product Name</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,0,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Unit Cost</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Category</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>ProductKey</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Category Code</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Color</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,0,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Unit Price</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,31,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished compressing segment 0 of column '<oii>Subcategory</oii>' for the '<oii>Product</oii>' table. (TableTMID='19'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:55:05.646,2026-11-25 12:55:05.633,2026-11-25 12:55:05.646,16,188,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,Finished Analyzing\Encoding segment 0 for the '<oii>Product</oii>' table. (TableTMID='19'),Success,
+ProgressReportEnd,Process,2026-11-25 12:55:05.646,2026-11-25 12:55:05.540,2026-11-25 12:55:05.646,109,47,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,"Finished processing the '<oii>Product-9730db17-a88f-43ad-b6f2-50ae8a679b18</oii>' partition of the '<oii>Product</oii>' table. (TableTMID='19', PartitionTMID='123')",Success,
+ProgressReportEnd,TabularRefresh,2026-11-25 12:55:05.646,2026-11-25 12:55:05.273,2026-11-25 12:55:05.646,375,78,Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Product.Product-9730db17-a88f-43ad-b6f2-50ae8a679b18,0,"Finished processing partition '<oii>Product-9730db17-a88f-43ad-b6f2-50ae8a679b18</oii>' of table '<oii>Product</oii>'. (TableTMID='19', PartitionTMID='123');
+
+[MashupCPUTime: 125 ms, MashupPeakMemory: 261928 KB]",Success,
+ProgressReportEnd,ExecuteSql,2026-11-25 12:55:06.023,2026-11-25 12:55:05.790,2026-11-25 12:55:06.023,235,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,"let __AS_Query__ = Date
+,
+__AS_Table__ = Table.FromValue(__AS_Query__),
+__AS_Compact__ = Table.RemoveColumns(__AS_Table__, Table.ColumnsOfType(__AS_Table__, { type table, type record, type list })),
+__AS_Effective__ = Table.TransformColumnNames(__AS_Compact__, Text.Clean)
+in __AS_Effective__",Success,
+ProgressReportEnd,ReadData,2026-11-25 12:55:06.163,2026-11-25 12:55:06.023,2026-11-25 12:55:06.163,141,94,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,4018,Finished reading data for the '<oii>Date</oii>' table. (TableTMID='16'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:55:06.163,2026-11-25 12:55:06.163,2026-11-25 12:55:06.163,0,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Compression for the segment '0' of the '<oii>Date</oii>' table completed in '86' steps with '30' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='16'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.163,2026-11-25 12:55:06.163,2026-11-25 12:55:06.163,0,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,16,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Year Quarter Number</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Working Day</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Year</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Quarter</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Month Short</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Day of Week Short</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Day of Week</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Year Month Short</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Date</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Day of Week Number</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Year Month Number</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Month</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,31,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Month Number</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Year Month</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.180,2026-11-25 12:55:06.180,0,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>End of Month</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Year Quarter</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:55:06.180,2026-11-25 12:55:06.180,2026-11-25 12:55:06.180,0,0,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished compressing segment 0 of column '<oii>Working Day Number</oii>' for the '<oii>Date</oii>' table. (TableTMID='16'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:55:06.180,2026-11-25 12:55:06.163,2026-11-25 12:55:06.180,16,172,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,Finished Analyzing\Encoding segment 0 for the '<oii>Date</oii>' table. (TableTMID='16'),Success,
+ProgressReportEnd,Process,2026-11-25 12:55:06.180,2026-11-25 12:55:06.023,2026-11-25 12:55:06.180,156,94,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,"Finished processing the '<oii>Date-44d762f0-a871-4687-b253-096276d9658b</oii>' partition of the '<oii>Date</oii>' table. (TableTMID='16', PartitionTMID='122')",Success,
+ProgressReportEnd,TabularRefresh,2026-11-25 12:55:06.180,2026-11-25 12:55:05.756,2026-11-25 12:55:06.180,423,109,Date-44d762f0-a871-4687-b253-096276d9658b,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Date.Date-44d762f0-a871-4687-b253-096276d9658b,0,"Finished processing partition '<oii>Date-44d762f0-a871-4687-b253-096276d9658b</oii>' of table '<oii>Date</oii>'. (TableTMID='16', PartitionTMID='122');
+
+[MashupCPUTime: 171 ms, MashupPeakMemory: 261936 KB]",Success,
+ProgressReportEnd,ExecuteSql,2026-11-25 12:55:06.930,2026-11-25 12:55:06.353,2026-11-25 12:55:06.930,578,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,"let __AS_Query__ = Sales
+,
+__AS_Table__ = Table.FromValue(__AS_Query__),
+__AS_Compact__ = Table.RemoveColumns(__AS_Table__, Table.ColumnsOfType(__AS_Table__, { type table, type record, type list })),
+__AS_Effective__ = Table.TransformColumnNames(__AS_Compact__, Text.Clean)
+in __AS_Effective__",Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:56:21.266,2026-11-25 12:56:16.936,2026-11-25 12:56:21.266,4331,4188,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Compression for the segment '0' of the '<oii>Sales</oii>' table completed in '5306' steps with '2576' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='22'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.316,2026-11-25 12:56:21.316,2026-11-25 12:56:21.316,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.333,2026-11-25 12:56:21.316,2026-11-25 12:56:21.333,16,31,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>StoreKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.333,2026-11-25 12:56:21.316,2026-11-25 12:56:21.333,16,31,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Currency Code</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.333,2026-11-25 12:56:21.316,2026-11-25 12:56:21.333,16,31,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Quantity</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Order Number</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Net Price</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,47,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Exchange Rate</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Unit Cost</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>ProductKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>CustomerKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Unit Price</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.346,2026-11-25 12:56:21.316,2026-11-25 12:56:21.346,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Order Date</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.363,2026-11-25 12:56:21.316,2026-11-25 12:56:21.363,47,47,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Line Number</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:21.380,2026-11-25 12:56:21.316,2026-11-25 12:56:21.380,63,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 0 of column '<oii>Delivery Date</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:56:21.380,2026-11-25 12:56:16.920,2026-11-25 12:56:21.380,4459,4797,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished Analyzing\Encoding segment 0 for the '<oii>Sales</oii>' table. (TableTMID='22'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:56:24.553,2026-11-25 12:56:16.920,2026-11-25 12:56:24.553,7633,7031,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Compression for the segment '1' of the '<oii>Sales</oii>' table completed in '7209' steps with '3298' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='22'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.583,2026-11-25 12:56:24.583,2026-11-25 12:56:24.583,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.600,2026-11-25 12:56:24.583,2026-11-25 12:56:24.600,16,31,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Currency Code</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.600,2026-11-25 12:56:24.583,2026-11-25 12:56:24.600,16,31,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Line Number</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Quantity</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>StoreKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Unit Price</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Delivery Date</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Order Date</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Exchange Rate</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Net Price</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>CustomerKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.616,2026-11-25 12:56:24.583,2026-11-25 12:56:24.616,31,63,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Unit Cost</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.630,2026-11-25 12:56:24.583,2026-11-25 12:56:24.630,47,94,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>ProductKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:24.630,2026-11-25 12:56:24.583,2026-11-25 12:56:24.630,47,94,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 1 of column '<oii>Order Number</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:56:24.630,2026-11-25 12:56:16.920,2026-11-25 12:56:24.630,7711,7813,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished Analyzing\Encoding segment 1 for the '<oii>Sales</oii>' table. (TableTMID='22'),Success,
+ProgressReportEnd,ReadData,2026-11-25 12:56:25.883,2026-11-25 12:55:06.930,2026-11-25 12:56:25.883,78952,20938,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,2349091,Finished reading data for the '<oii>Sales</oii>' table. (TableTMID='22'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:56:26.256,2026-11-25 12:56:26.023,2026-11-25 12:56:26.256,234,219,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Compression for the segment '2' of the '<oii>Sales</oii>' table completed in '2089' steps with '1012' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='22'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Quantity</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Currency Code</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Line Number</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>StoreKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Exchange Rate</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Unit Cost</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Order Number</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>ProductKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Unit Price</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Delivery Date</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>CustomerKey</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,2026-11-25 12:56:26.256,0,0,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Order Date</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.273,2026-11-25 12:56:26.256,2026-11-25 12:56:26.273,16,31,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished compressing segment 2 of column '<oii>Net Price</oii>' for the '<oii>Sales</oii>' table. (TableTMID='22'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:56:26.273,2026-11-25 12:56:26.023,2026-11-25 12:56:26.273,250,250,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,Finished Analyzing\Encoding segment 2 for the '<oii>Sales</oii>' table. (TableTMID='22'),Success,
+ProgressReportEnd,Process,2026-11-25 12:56:26.303,2026-11-25 12:55:06.930,2026-11-25 12:56:26.303,79374,21094,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,"Finished processing the '<oii>Sales-4929449f-be0b-48cf-a44e-c644698415ba</oii>' partition of the '<oii>Sales</oii>' table. (TableTMID='22', PartitionTMID='124')",Success,
+ProgressReportEnd,TabularRefresh,2026-11-25 12:56:26.303,2026-11-25 12:55:06.306,2026-11-25 12:56:26.303,79999,21141,Sales-4929449f-be0b-48cf-a44e-c644698415ba,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Sales.Sales-4929449f-be0b-48cf-a44e-c644698415ba,0,"Finished processing partition '<oii>Sales-4929449f-be0b-48cf-a44e-c644698415ba</oii>' of table '<oii>Sales</oii>'. (TableTMID='22', PartitionTMID='124');
+
+[MashupCPUTime: 74546 ms, MashupPeakMemory: 327952 KB]",Success,
+ProgressReportEnd,ExecuteSql,2026-11-25 12:56:26.646,2026-11-25 12:56:26.413,2026-11-25 12:56:26.646,234,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,"let __AS_Query__ = Store
+,
+__AS_Table__ = Table.FromValue(__AS_Query__),
+__AS_Compact__ = Table.RemoveColumns(__AS_Table__, Table.ColumnsOfType(__AS_Table__, { type table, type record, type list })),
+__AS_Effective__ = Table.TransformColumnNames(__AS_Compact__, Text.Clean)
+in __AS_Effective__",Success,
+ProgressReportEnd,ReadData,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,74,Finished reading data for the '<oii>Store</oii>' table. (TableTMID='25'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Compression for the segment '0' of the '<oii>Store</oii>' table completed in '1' steps with '1' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='25'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Country</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>State</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Status</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Name</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Square Meters</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>StoreKey</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Store Code</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Open Date</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished compressing segment 0 of column '<oii>Close Date</oii>' for the '<oii>Store</oii>' table. (TableTMID='25'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,2026-11-25 12:56:26.646,0,0,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,Finished Analyzing\Encoding segment 0 for the '<oii>Store</oii>' table. (TableTMID='25'),Success,
+ProgressReportEnd,Process,2026-11-25 12:56:26.663,2026-11-25 12:56:26.646,2026-11-25 12:56:26.663,16,16,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,"Finished processing the '<oii>Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc</oii>' partition of the '<oii>Store</oii>' table. (TableTMID='25', PartitionTMID='125')",Success,
+ProgressReportEnd,TabularRefresh,2026-11-25 12:56:26.663,2026-11-25 12:56:26.396,2026-11-25 12:56:26.663,266,31,Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Store.Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc,0,"Finished processing partition '<oii>Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc</oii>' of table '<oii>Store</oii>'. (TableTMID='25', PartitionTMID='125');
+
+[MashupCPUTime: 46 ms, MashupPeakMemory: 0 KB]",Success,
+ProgressReportEnd,ExecuteSql,2026-11-25 12:56:27.023,2026-11-25 12:56:26.803,2026-11-25 12:56:27.023,219,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,"let __AS_Query__ = #""Currency Exchange""
+,
+__AS_Table__ = Table.FromValue(__AS_Query__),
+__AS_Compact__ = Table.RemoveColumns(__AS_Table__, Table.ColumnsOfType(__AS_Table__, { type table, type record, type list })),
+__AS_Effective__ = Table.TransformColumnNames(__AS_Compact__, Text.Clean)
+in __AS_Effective__",Success,
+ProgressReportEnd,ReadData,2026-11-25 12:56:27.646,2026-11-25 12:56:27.023,2026-11-25 12:56:27.646,625,406,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,100450,Finished reading data for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'),Success,
+ProgressReportEnd,VertiPaq,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Compression for the segment '0' of the '<oii>Currency Exchange</oii>' table completed in '63' steps with '27' clusters computed in total. Execution hasn't been timeboxed. (TableTMID='28'),Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Finished compressing segment 0 of column '<oii>RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61</oii>' for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Finished compressing segment 0 of column '<oii>FromCurrency</oii>' for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Finished compressing segment 0 of column '<oii>Exchange</oii>' for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Finished compressing segment 0 of column '<oii>Date</oii>' for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,CompressSegment,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Finished compressing segment 0 of column '<oii>ToCurrency</oii>' for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'). (ComprInfoClass='703066').,Success,
+ProgressReportEnd,AnalyzeEncodeData,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,2026-11-25 12:56:27.680,0,0,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,Finished Analyzing\Encoding segment 0 for the '<oii>Currency Exchange</oii>' table. (TableTMID='28'),Success,
+ProgressReportEnd,Process,2026-11-25 12:56:27.680,2026-11-25 12:56:27.023,2026-11-25 12:56:27.680,656,438,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,"Finished processing the '<oii>Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be</oii>' partition of the '<oii>Currency Exchange</oii>' table. (TableTMID='28', PartitionTMID='126')",Success,
+ProgressReportEnd,TabularRefresh,2026-11-25 12:56:27.710,2026-11-25 12:56:26.773,2026-11-25 12:56:27.710,938,469,Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0838e63d-4a32-4bf9-baff-40e855072adb.Model.Currency Exchange.Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be,0,"Finished processing partition '<oii>Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be</oii>' of table '<oii>Currency Exchange</oii>'. (TableTMID='28', PartitionTMID='126');
+
+[MashupCPUTime: 656 ms, MashupPeakMemory: 327964 KB]",Success,
+ProgressReportEnd,Rollback,2026-11-25 13:15:23.056,2026-11-25 13:15:23.010,2026-11-25 13:15:23.056,47,,,,,,Success,
+CommandEnd,Batch,2026-11-25 13:15:23.056,,,,1168406,,,,"<Batch Transaction=""false"" xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine"">
+  <Refresh xmlns=""http://schemas.microsoft.com/analysisservices/2014/engine"">
+    <DatabaseID>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseID>
+    <MaxParallelism>1</MaxParallelism>
+    <Partitions>
+      <xs:schema xmlns:xs=""http://www.w3.org/2001/XMLSchema"" xmlns:sql=""urn:schemas-microsoft-com:xml-sql"">
+        <xs:element>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element type=""row""/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:complexType name=""row"">
+          <xs:sequence>
+            <xs:element name=""ID"" type=""xs:unsignedLong"" sql:field=""ID"" minOccurs=""0""/>
+            <xs:element name=""ID.Table"" type=""xs:string"" sql:field=""ID.Table"" minOccurs=""0""/>
+            <xs:element name=""ID.Partition"" type=""xs:string"" sql:field=""ID.Partition"" minOccurs=""0""/>
+            <xs:element name=""RefreshType"" type=""xs:long"" sql:field=""RefreshType"" minOccurs=""0""/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:schema>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>121</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>122</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>123</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>124</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>125</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>126</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+      <row xmlns=""urn:schemas-microsoft-com:xml-analysis:rowset"">
+        <ID>127</ID>
+        <RefreshType>1</RefreshType>
+      </row>
+    </Partitions>
+  </Refresh>
+  <SequencePoint xmlns=""http://schemas.microsoft.com/analysisservices/2014/engine"">
+    <DatabaseID>0838e63d-4a32-4bf9-baff-40e855072adb</DatabaseID>
+  </SequencePoint>
+</Batch>
+
+[MashupCPUTime: 1131031 ms, MashupPeakMemory: 3667996 KB]",Failure,-1052311312
+Error,,2026-11-25 13:15:23.056,,,,,,,,"{""RootActivityId"":""82A5D4F8-731E-43BA-93BD-5B165D6638D5""} The M evaluation exceeded the memory limit. To address the issue consider optimizing the M expressions, reducing the concurrency of operations that are memory intensive or upgrading to increase the available memory. <ccon>Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.</ccon>;<ccon>Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.
+Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.
+Container exited unexpectedly with code 0x0000DEAD. PID: 22516.</ccon>. {""RootActivityId"":""82A5D4F8-731E-43BA-93BD-5B165D6638D5""}",,
+CommandEnd,JsonCommand,2026-11-25 13:15:23.056,2026-11-25 12:54:44.470,2026-11-25 13:15:23.056,1238585,1168594,,,,"{
+  ""sequence"": {
+    ""operations"": [
+      {
+        ""refresh"": {
+          ""type"": ""full"",
+          ""objects"": [
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""Customer"",
+              ""partition"": ""Customer-bee8b62a-fee2-49b8-a0b6-5518e67a2d59""
+            },
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""Date"",
+              ""partition"": ""Date-44d762f0-a871-4687-b253-096276d9658b""
+            },
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""Product"",
+              ""partition"": ""Product-9730db17-a88f-43ad-b6f2-50ae8a679b18""
+            },
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""Sales"",
+              ""partition"": ""Sales-4929449f-be0b-48cf-a44e-c644698415ba""
+            },
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""Store"",
+              ""partition"": ""Store-4e2fa8b8-517f-4c17-ae5a-7d36051099bc""
+            },
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""Currency Exchange"",
+              ""partition"": ""Currency Exchange-84d00514-3ac1-4a6c-a61b-f2bed7b860be""
+            },
+            {
+              ""database"": ""0838e63d-4a32-4bf9-baff-40e855072adb"",
+              ""table"": ""PQ Customer RFM"",
+              ""partition"": ""PQ Customer RFM""
+            }
+          ]
+        }
+      }
+    ],
+    ""maxParallelism"": 1
+  }
+}
+
+[PeakMemory: 3759693 KB, MashupCPUTime: 1131031 ms, MashupPeakMemory: 3667996 KB]",Failure,-1052311312
+Error,,2026-11-25 13:15:23.056,,,,,,,,"The M evaluation exceeded the memory limit. To address the issue consider optimizing the M expressions, reducing the concurrency of operations that are memory intensive or upgrading to increase the available memory. <ccon>Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.</ccon>;<ccon>Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.
+Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.
+Container exited unexpectedly with code 0x0000DEAD. PID: 22516.</ccon>. {""RootActivityId"":""82A5D4F8-731E-43BA-93BD-5B165D6638D5""}",,
+Error,,2026-11-25 13:15:23.056,,,,,,,,"The M evaluation exceeded the memory limit. To address the issue consider optimizing the M expressions, reducing the concurrency of operations that are memory intensive or upgrading to increase the available memory. <ccon>Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.</ccon>;<ccon>Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.
+Container exited unexpectedly with code 0x0000DEAD. PID: 22516.
+Used features: ADOMD.NET/17.0.102.16.
+Container exited unexpectedly with code 0x0000DEAD. PID: 22516.</ccon>. {""RootActivityId"":""82A5D4F8-731E-43BA-93BD-5B165D6638D5""}",,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:44.471Z"",
+	""timeEnd"": ""2026-11-25T13:15:23.056Z"",
+
+	""durationMs"": 1238585,
+	""externalQueryExecutionTimeMs"": 1152360,
+	""vertipaqJobCpuTimeMs"": 13422,
+	""mEngineCpuTimeMs"": 1131031,
+	""managedTaskCpuTimeMs"": 94,
+	""queryProcessingCpuTimeMs"": 156,
+	""totalCpuTimeMs"": 1168594,
+	""executionDelayMs"": 2,
+
+	""approximatePeakMemConsumptionKB"": 3759693,
+	""mEnginePeakMemoryKB"": 3667996,
+
+	""tabularConnectionTimeoutMs"": 17999000,
+
+	""commandType"": ""Batch"",
+	""discoverType"": 136,
+	""queryDialect"": 4,
+	""errorCount"": 4,
+	""refreshParallelism"": 1,
+	""vertipaqTotalRows"": 2561140,
+	""intendedUsage"": 2
+}",,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T13:15:23.072Z"",
+	""timeEnd"": ""2026-11-25T13:15:23.087Z"",
+
+	""durationMs"": 16,
+	""queryProcessingCpuTimeMs"": 16,
+	""totalCpuTimeMs"": 16,
+	""executionDelayMs"": 0,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""ActAs"",
+	""intendedUsage"": 2
+}",,
+CommandEnd,RollbackTransaction,2026-11-25 13:15:23.086,2026-11-25 13:15:23.086,2026-11-25 13:15:23.086,0,0,,,,"<RollbackTransaction xmlns=""http://schemas.microsoft.com/analysisservices/2003/engine""/>
+
+[PeakMemory: 0 KB]",Failure,-1056178164
+Error,,2026-11-25 13:15:23.086,,,,,,,,The commit or rollback request cannot be completed because there is no active transaction in this session.,,
+Error,,2026-11-25 13:15:23.086,,,,,,,,The commit or rollback request cannot be completed because there is no active transaction in this session.,,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T13:15:23.087Z"",
+	""timeEnd"": ""2026-11-25T13:15:23.087Z"",
+
+	""durationMs"": 0,
+	""totalCpuTimeMs"": 0,
+	""executionDelayMs"": 0,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""Transaction"",
+	""errorCount"": 1,
+	""intendedUsage"": 2
+}",,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T12:54:42.126Z"",
+	""timeEnd"": ""2026-11-25T13:15:23.103Z"",
+
+	""durationMs"": 1240977,
+	""totalCpuTimeMs"": 0,
+	""executionDelayMs"": 0,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""Subscribe"",
+	""intendedUsage"": 2
+}",,
+ExecutionMetrics,,,,,,,,,,"{
+	""timeStart"": ""2026-11-25T13:15:23.103Z"",
+	""timeEnd"": ""2026-11-25T13:15:23.103Z"",
+
+	""durationMs"": 0,
+	""totalCpuTimeMs"": 0,
+	""executionDelayMs"": 0,
+
+	""approximatePeakMemConsumptionKB"": 0,
+
+	""commandType"": ""Unsubscribe"",
+	""intendedUsage"": 2
+}",,

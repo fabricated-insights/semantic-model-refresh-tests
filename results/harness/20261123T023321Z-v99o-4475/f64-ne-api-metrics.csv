@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-23T03:06:07.0242623Z,v99o-sorts,2026-11-23T02:38:31.225Z,2026-11-23T03:06:07.024Z,failed,25431.0,25290.0,27.6,2112.0,2061.0,22.0,2017009,6

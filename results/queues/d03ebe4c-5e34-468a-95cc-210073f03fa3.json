@@ -1,0 +1,209 @@
+{
+  "job_id": "d03ebe4c-5e34-468a-95cc-210073f03fa3",
+  "commit": "3f3664b0c9f3f69adfe71227615b57f4f9e5871a",
+  "pinned": {
+    "main": "3f3664b0c9f3f69adfe71227615b57f4f9e5871a"
+  },
+  "started_utc": "2026-11-22T11:29:04+00:00",
+  "queue": [
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99b-one-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99c-crossjoin-only",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99e-sales-flat",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99h-staging-buffers",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99i-buffer-stg-sales",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 1
+    },
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99b-one-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99c-crossjoin-only",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99e-sales-flat",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99f-calc-tables",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99g-sales-copy",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99h-staging-buffers",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99i-buffer-stg-sales",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    },
+    {
+      "variant": "v99j-buffer-stg-customer",
+      "targets": "PPU",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "round": 2
+    }
+  ],
+  "finished": "Completed"
+}

@@ -1,0 +1,83 @@
+{
+  "job_id": "5a3bb3c9-a83e-4bc8-aa19-8e5655dea59f",
+  "commit": "37f48ac3922a7d064f6d40334be17a81b7c93d66",
+  "pinned": {
+    "main": "37f48ac3922a7d064f6d40334be17a81b7c93d66"
+  },
+  "started_utc": "2026-11-24T18:04:51+00:00",
+  "queue": [
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "1",
+      "round": 1
+    },
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "2",
+      "round": 1
+    },
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "1",
+      "round": 2
+    },
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "2",
+      "round": 2
+    },
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "1",
+      "round": 3
+    },
+    {
+      "variant": "v99-kitchen-sink",
+      "targets": "F64",
+      "data_tag": "data-1m-v1",
+      "source_type": "parquet",
+      "clear_first": "false",
+      "deploy_pro": "false",
+      "task": "refresh",
+      "cooldown_seconds": 0,
+      "max_parallelism": "2",
+      "round": 3
+    }
+  ],
+  "finished": "Completed"
+}

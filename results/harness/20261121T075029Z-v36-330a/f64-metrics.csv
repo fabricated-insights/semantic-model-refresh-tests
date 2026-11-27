@@ -1,0 +1,2 @@
+Timestamp,Model,TimeStart,TimeEnd,Result,PeakMemMB,MEnginePeakMB,DurationMin,TotalCpuSec,MEngineCpuSec,VertipaqCpuSec,RowsLoaded,RefreshParallelism
+2026-11-21T08:04:48.3848298Z,v36-calc-summary-month-grain,2026-11-21T07:51:56.909Z,2026-11-21T08:04:48.391Z,refreshed,14684.0,1705.0,12.86,1471.0,628.0,406.0,78870826,6
