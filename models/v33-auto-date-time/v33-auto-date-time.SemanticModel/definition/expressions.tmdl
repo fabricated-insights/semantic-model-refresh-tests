@@ -4,9 +4,21 @@ expression DataTag = "data-1m-v1" meta [IsParameterQuery=true, List={"data-1m-v1
 
 	annotation PBI_ResultType = Text
 
-/// Where the data is loaded from: parquet (the files in the release, as measured in the lab), parquet-nobuffer (the same files without Binary.Buffer) or csv (the same data as CSV files in the releases data-1m-csv and data-10m-csv). The sql source is on the branch sql-switch.
-expression SourceType = "parquet" meta [IsParameterQuery=true, List={"parquet", "parquet-nobuffer", "csv"}, DefaultValue="parquet", Type="Text", IsParameterQueryRequired=true]
+/// Where the data is loaded from: parquet (the files in the release, as measured in the lab), parquet-nobuffer (the same files without Binary.Buffer), csv (the same data as CSV files in the releases data-1m-csv and data-10m-csv) or sql (the same tables in a lakehouse, through its SQL endpoint: set SqlEndpoint and SqlDatabase)
+expression SourceType = "parquet" meta [IsParameterQuery=true, List={"parquet", "parquet-nobuffer", "csv", "sql"}, DefaultValue="parquet", Type="Text", IsParameterQueryRequired=true]
 	lineageTag: 3d1e9f29-f5da-402a-a09b-b18aa0adc36e
+
+	annotation PBI_ResultType = Text
+
+/// SQL endpoint of your lakehouse (Lakehouse settings, SQL analytics endpoint), used when SourceType is sql. Replace the placeholder.
+expression SqlEndpoint = "your-sql-endpoint.datawarehouse.fabric.microsoft.com" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3fb4c7bc-8bab-462b-b489-6390a487a465
+
+	annotation PBI_ResultType = Text
+
+/// Lakehouse that holds the data, used when SourceType is sql. harness/load-lakehouse.Notebook loads it as lab_data.
+expression SqlDatabase = "lab_data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 269f456b-824f-46d8-9108-4a1f744572a6
 
 	annotation PBI_ResultType = Text
 
@@ -22,7 +34,10 @@ expression fnLoadParquet =
 		    Name = Text.BeforeDelimiter(FileName, "."),
 		    UsedTag = DataTag,
 		    Source =
-		        if SourceType = "csv" then
+		        if SourceType = "sql" then
+		            // The lakehouse SqlDatabase through its SQL endpoint: schema data_1m or data_10m, one table per file.
+		            Sql.Database(SqlEndpoint, SqlDatabase){[Schema = (if UsedTag = "data-10m-v1" then "data_10m" else "data_1m"), Item = Name]}[Data]
+		        else if SourceType = "csv" then
 		            // The same data as CSV, in the release data-1m-csv or data-10m-csv, typed as the Parquet files are.
 		            Table.TransformColumnTypes(
 		                Table.RenameColumns(
@@ -69,9 +84,9 @@ expression fnLoadParquet =
 		        sales = {{"OrderKey", Int64.Type}, {"LineNumber", Int32.Type}, {"OrderDate", type datetime}, {"DeliveryDate", type datetime}, {"CustomerKey", Int32.Type}, {"StoreKey", Int32.Type}, {"ProductKey", Int32.Type}, {"Quantity", Int32.Type}, {"UnitPrice", Decimal.Type}, {"NetPrice", Decimal.Type}, {"UnitCost", Decimal.Type}, {"CurrencyCode", type text}, {"ExchangeRate", Decimal.Type}},
 		        store = {{"StoreKey", Int32.Type}, {"StoreCode", Int32.Type}, {"GeoAreaKey", Int32.Type}, {"CountryCode", type text}, {"CountryName", type text}, {"State", type text}, {"OpenDate", type datetime}, {"CloseDate", type datetime}, {"Description", type text}, {"SquareMeters", Int32.Type}, {"Status", type text}}
 		    ],
-		    // Only the Parquet timestamps carry a time zone (UTC); CSV skips this step.
+		    // Only the Parquet timestamps carry a time zone (UTC); SQL and CSV skip this step.
 		    ZoneColumns = Table.SelectRows(Table.Schema(Source), each [Kind] = "datetimezone")[Name],
-		    RemovedZones = if SourceType = "csv" then Source else Table.TransformColumns(
+		    RemovedZones = if SourceType = "sql" or SourceType = "csv" then Source else Table.TransformColumns(
 		        Source,
 		        List.Transform(ZoneColumns, (c) => {c, each if _ = null then null else DateTimeZone.RemoveZone(_), type datetime})
 		    )
