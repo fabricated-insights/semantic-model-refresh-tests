@@ -72,9 +72,28 @@ You need a Fabric or Premium workspace connected to a GitHub or Azure DevOps rep
 
 1. Fork or copy this repo.
 2. In the workspace, connect Git to your copy, folder `models` (or the repo root if you also want the harness items). Update from Git creates the semantic models and their reports.
-3. The models download the data from the releases of this repo (`fnLoadParquet` in each model's `expressions.tmdl`): `data-1m-v1` and `data-10m-v1` as Parquet, `data-1m-csv` and `data-10m-csv` as CSV for the source test. On the first refresh, set the data source credentials of `https://github.com` to Anonymous in the semantic model settings.
+3. The models download the data from the releases of this repo (`fnLoadParquet` in each model's `expressions.tmdl`): `data-1m-v1` and `data-10m-v1` as Parquet, `data-1m-csv` and `data-10m-csv` as CSV. On the first refresh, set the data source credentials of `https://github.com` to Anonymous in the semantic model settings.
 4. Refresh the model in the service. To see its peak memory, turn on workspace monitoring (F64 or another Fabric capacity) and run `analysis/refresh-memory.kql` in a KQL queryset on the monitoring database.
 5. The data size is the `DataTag` parameter in `expressions.tmdl`: `data-1m-v1` or `data-10m-v1`. Change it in TMDL and commit, not in the service, so the workspace and Git stay the same.
+
+### Switch the source
+
+Every model has a `SourceType` parameter in `expressions.tmdl`. It changes only where the rows come from; everything after `fnLoadParquet` is the same for every source.
+
+| `SourceType` | Reads |
+|---|---|
+| `parquet` (default) | The Parquet files of the release, with `Binary.Buffer`, as measured in the lab |
+| `parquet-nobuffer` | The same files without `Binary.Buffer` |
+| `csv` | The same data as CSV files, from the releases `data-1m-csv` and `data-10m-csv` |
+
+The CSV files come from the same github.com address as the Parquet files, so the Anonymous credential covers both.
+
+The SQL source of the test is on the branch `sql-switch`: the same models with a fourth value, `sql`, which reads the tables from a lakehouse through its SQL endpoint. It is on a branch because a model that contains a SQL source asks for SQL credentials in the service even when it reads Parquet. To use it:
+
+1. Create a lakehouse named `lab_data` with schemas enabled, in the workspace where `harness/load-lakehouse.Notebook` runs, and run the notebook. It writes the tables to the schemas `data_1m` and `data_10m`.
+2. Connect your workspace to the branch `sql-switch`.
+3. In each model's `expressions.tmdl`, set `SqlEndpoint` to your lakehouse's SQL analytics endpoint (it holds the placeholder `your-sql-endpoint.datawarehouse.fabric.microsoft.com`), `SqlDatabase` to the lakehouse name, and `SourceType` to `sql`. Commit, then Update from Git.
+4. In the semantic model settings, sign in to the SQL data source with an account that can read the lakehouse.
 
 To run the harness itself, see `docs/harness.md`. It needs your own IDs in place of the placeholders below.
 
