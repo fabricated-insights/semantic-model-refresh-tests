@@ -3,7 +3,7 @@
 The models, the test harness and the refresh results behind Part 2 of my Substack series on what a Power BI semantic model needs during refresh.
 
 - Part 1: [Power BI Pro vs F64 1:0](https://fabricatedinsights.substack.com/p/power-bi-pro-vs-f64-1-0-why-your). A small model that refreshes on Pro fails on Fabric.
-- Part 2: Why Pro won: what bad practices cost your semantic model refresh. This repo.
+- Part 2: [Why Pro won [sometimes]: what bad practices cost your semantic model refresh](https://fabricatedinsights.substack.com/p/why-pro-won-sometimes-what-bad-practices). This repo.
 - Part 3 (coming): the query side. The query results and the detailed lab notes come with Part 3.
 
 ## What is in this repo
