@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "v19b-rfm-only-1m"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0512eb16-6c20-49e3-bf98-41df680a8797"
+  }
+}

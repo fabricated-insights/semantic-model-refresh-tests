@@ -1,10 +1,12 @@
 # Semantic model refresh tests
 
-The models, the test harness and the refresh results behind Part 2 of my Substack series on what a Power BI semantic model needs during refresh.
+The models, the test harness and the results behind my Substack series on what a Power BI semantic model needs during refresh and when users query it.
+
+Compare any two models on the compare page: https://fabricated-insights.github.io/semantic-model-refresh-tests/
 
 - Part 1: [Power BI Pro vs F64 1:0](https://fabricatedinsights.substack.com/p/power-bi-pro-vs-f64-1-0-why-your). A small model that refreshes on Pro fails on Fabric.
 - Part 2: [Why Pro won [sometimes]: what bad practices cost your semantic model refresh](https://fabricatedinsights.substack.com/p/why-pro-won-sometimes-what-bad-practices). This repo.
-- Part 3 (coming): the query side. The query results and the detailed lab notes come with Part 3.
+- Part 3 (coming): the query side. Its results and the lab notes are already here: `docs/lab-findings.md` and `docs/lab-findings-queries.md`.
 
 ## What is in this repo
 
@@ -35,8 +37,15 @@ The data comes in two sizes: 1M orders (2.35M sales rows) and 10M orders (23.7M 
 | `analysis/refresh-memory.kql` | KQL to read the peak memory of your own refreshes from workspace monitoring |
 | `analysis/export-sql-query-log.py` | Exports the SQL endpoint query log |
 | `docs/harness.md` | How the harness works, its parameters and its limits |
+| `docs/lab-findings.md` | The lab notes: every refresh finding with its numbers and runs |
+| `docs/lab-findings-queries.md` | The query side: what the models cost when users open reports (Part 3) |
 | `docs/data-1m-profile.md` | Row counts and value ranges of the 1M data |
-| `docs/screenshots/` | Refresh failures as the service showed them |
+| `docs/screenshots/` | Refresh failures and Capacity Metrics views as the service showed them |
+| `models/<model>/<model>-workload.Report/` | The query workload report of a model: the pages the query test opened (Part 3) |
+| `reports/` | The generator and spec of the workload reports, their DAX queries and their validation |
+| `results/query-*.csv` | The query test results (Part 3) |
+| `analysis/query-perf.kql` | KQL for the query side |
+| `site/` | The compare page; `site/build_data.py` builds its data from `results/`, `docs/lab-findings.md` and `site/models.yaml` |
 
 ## The models
 
@@ -44,6 +53,9 @@ The data comes in two sizes: 1M orders (2.35M sales rows) and 10M orders (23.7M 
 |---|---|
 | v00-baseline | The clean reference model: star schema, typed columns, no calculated columns or tables, single direction relationships, Auto date/time off |
 | v18-pq-10m-summary | v00 plus one small table aggregated in Power Query from the 10M Sales file |
+| v19-pq-heavy-10m | v00 plus five Power Query analyses on the 10M data (merges, Group By with distinct counts, rankings, a self join) |
+| v19a-rfm-only | v19 with only its customer RFM analysis, on 10M |
+| v19b-rfm-only-1m | v19a on 1M |
 | v20-pq-sort | v00 plus two sorts of Sales in Power Query |
 | v21-pq-group-by | v00 plus one summary table built with a Group By in Power Query |
 | v22-dax-calc-columns | v00 plus eight calculated columns on Sales |

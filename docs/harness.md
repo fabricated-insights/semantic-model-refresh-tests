@@ -20,7 +20,7 @@ The harness runs one variant from this repo on the lab capacities and records wh
 
 1. Build or change the variant in `models/<variant>/`. Commit and push.
 2. `python harness/run_variant.py <variant> --targets F2,F64`
-3. Read the summary it prints.
+3. Read the summary it prints. Update the variant README and `docs/lab-findings.md` from it.
 4. Commit the new rows and the run folder.
 
 What the driver does:
@@ -55,7 +55,8 @@ If a check fails, the notebook writes a summary with the reason and ends as fail
 | `harness_run_id` | empty | Run folder name. Empty means generate one |
 | `max_refresh_minutes` | `120` | When to stop polling a refresh |
 | `max_log_wait_minutes` | `20` | When to stop waiting for the monitoring event |
-| `task` | `refresh` | `refresh`, or `sizes` (VertiPaq size of every model in the target workspaces; driver: `run_variant.py all --task sizes --targets F64old,F2,PPU`). The notebook also has query tasks (`queries`, `xmla`); they belong to the query side of the lab, which comes with Part 3 |
+| `task` | `refresh` | `refresh`, `queries` (query workload) `xmla` (chosen visual queries through XMLA under a trace) or `sizes` (VertiPaq size of every model in the target workspaces; driver: `run_variant.py all --task sizes --targets F64old,F2,PPU`) |
+| `visuals` | empty | xmla task (`--visuals v20,v18`): visual ids to send; empty means every visual of the pages in `pages` |
 | `clear_first` | `false` | Refresh task (`--clear-first`): run a `clearValues` refresh first, so the model is empty when the full refresh starts |
 | `source_type` | empty | The `SourceType` the model must read back (parquet, parquet-nobuffer, csv, sql). Empty: not checked. Models without the parameter read back parquet |
 | `deploy_pro` | `false` | `true`: before a Pro run, copy the model definition from the F64 workspace (synced from Git) to Pro. The queue sets it; the driver deploys Pro itself |
@@ -84,6 +85,16 @@ The results stay in `harness_lake` until collected (`refresh_runs` table, `Files
 Source tests run in their own workspaces, each synced (folder `models`) from a branch where the models carry the `SourceType` switch: `F2-csv` (branch `csv-switch`), `F2-sql` and `F64-NE` (`sql-switch`; F64-NE is a second F64 trial capacity, in North Europe, recorded apart from F64). The harness stays in the F64 workspace and drives them like any target. `run_queue.py start ... --targets F64-NE` pins the commit of that branch and reads `DataTag` and `SourceType` from it; one queue follows one branch. Before each refresh in these workspaces the notebook sets the GitHub source to anonymous and, for `SourceType` sql, binds the SQL source to the shared cloud connection `semantic-model-test-sql` (OAuth, the lab user's sign-in). `main` keeps no SQL data source: a `Sql.Database` call makes the service require SQL credentials even when the model reads Parquet.
 
 To switch the source or the data size of a variant for a queue, change `SourceType` or `DataTag` in its TMDL and commit, as for 1M and 10M below. Never in the service.
+
+## The xmla task
+
+For capacities without workspace monitoring (F2). The queries task sends DAX through the executeQueries REST API, which returns one result set and no server numbers: on F2 it shows only the client time, and a matrix (two result sets) comes back as `DaxResultsetCountNotSupported` even when the engine finished it.
+
+The xmla task sends the DAX of chosen visuals through XMLA (semantic-link `evaluate_dax`), one at a time, with the cache cleared before each, while an XMLA trace records `QueryEnd` and `ExecutionMetrics`. `QueryEnd` is matched to the query by the `__LabTag` variable in its text; `ExecutionMetrics` has no query text and is matched by its start time inside the query's client window. Results go to `results/query-xmla.csv` and the raw trace to the run folder.
+
+On F64 the trace gave the same peak as the workspace logs for the same query (v00 10M, p20 v20: 860 MB through the trace, 861 MB in SemanticModelLogs).
+
+Example: `python harness/run_variant.py v00-baseline --targets F2 --task xmla --pages p20 --visuals v20,v18,v05 --repeats 3`
 
 ## How the refresh is matched in the logs
 
